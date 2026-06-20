@@ -1,0 +1,12 @@
+{
+  "nome": "blank",
+  "descricao": "Só a esteira; escolha a stack na etapa de planejar",
+  "linguagem": "indefinida",
+  "stack": [],
+  "ds": "none",
+  "comandos": {
+    "check": "echo 'defina o check ao planejar'",
+    "lint": "echo 'defina o lint ao planejar'",
+    "test": "echo 'defina o test ao planejar'"
+  }
+}

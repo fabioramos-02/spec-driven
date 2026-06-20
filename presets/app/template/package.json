@@ -1,0 +1,13 @@
+{
+  "name": "{{nome}}",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@design-system-ms/ds-sis": "^0.1.0"
+  },
+  "scripts": {
+    "build": "echo 'configure seu bundler (Next.js ou Vite)'",
+    "lint": "echo 'configure o eslint'",
+    "test": "echo 'configure os testes'"
+  }
+}

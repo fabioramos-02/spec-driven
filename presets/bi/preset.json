@@ -1,0 +1,12 @@
+{
+  "nome": "bi",
+  "descricao": "Dashboard / Power BI com tema do DS",
+  "linguagem": "json",
+  "stack": ["power-bi"],
+  "ds": "tokens",
+  "comandos": {
+    "check": "node tema/build-tema.mjs",
+    "lint": "echo 'sem lint'",
+    "test": "echo 'sem teste'"
+  }
+}

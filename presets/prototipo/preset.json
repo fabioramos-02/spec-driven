@@ -1,0 +1,12 @@
+{
+  "nome": "prototipo",
+  "descricao": "Protótipo rápido (HTML + DS), sem rigor de teste",
+  "linguagem": "html",
+  "stack": ["html", "css"],
+  "ds": "css",
+  "comandos": {
+    "check": "echo 'ok'",
+    "lint": "echo 'sem lint'",
+    "test": "echo 'sem teste'"
+  }
+}

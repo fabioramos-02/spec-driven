@@ -1,0 +1,41 @@
+{
+  "name": "@fabioramos/create-esteira-gov",
+  "version": "0.1.0",
+  "description": "Scaffold de esteira spec-driven multi-agente Claude para projetos gov MS (app, BI, dados, protótipo).",
+  "type": "module",
+  "bin": {
+    "create-esteira-gov": "dist/bin/index.js"
+  },
+  "files": [
+    "dist",
+    "template",
+    "presets"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check": "node scripts/check-limits.mjs",
+    "prepublishOnly": "npm run build && npm run check"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "spec-driven",
+    "claude",
+    "claude-code",
+    "scaffold",
+    "create",
+    "governo",
+    "design-system",
+    "ms"
+  ],
+  "author": "Fabio Ramos",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}

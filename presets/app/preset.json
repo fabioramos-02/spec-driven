@@ -1,0 +1,12 @@
+{
+  "nome": "app",
+  "descricao": "App web gov acessível (Next/React + DS)",
+  "linguagem": "typescript",
+  "stack": ["next", "react"],
+  "ds": "css+wc",
+  "comandos": {
+    "check": "npm run build",
+    "lint": "npm run lint",
+    "test": "npm test"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "nome": "dados",
+  "descricao": "ETL + análise de dados (Python) com paleta do DS",
+  "linguagem": "python",
+  "stack": ["python", "pandas"],
+  "ds": "tokens",
+  "comandos": {
+    "check": "python -m compileall src",
+    "lint": "ruff check .",
+    "test": "pytest -q"
+  }
+}
