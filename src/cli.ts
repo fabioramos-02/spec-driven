@@ -30,7 +30,7 @@ function usage(): void {
 create-esteira-gov — scaffold de esteira spec-driven (gov MS)
 
 Uso:
-  npx @fabioramos/create-esteira-gov <nome> [--preset <preset>]
+  npx @fabioramos_02/create-esteira-gov <nome> [--preset <preset>]
 
 Presets: ${listPresets(pkgRoot).join(", ") || "(nenhum)"}
 `);

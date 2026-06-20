@@ -1,4 +1,4 @@
-# Prompt-alvo — Construir `@fabioramos/create-esteira-gov`
+# Prompt-alvo — Construir `@fabioramos_02/create-esteira-gov`
 
 > Gerado via `/prompt` (Arquiteto de Prompts) em 2026-06-20. V3 (pendências resolvidas + presets generalizados).
 > Cole este prompt num Claude Code apontado para este repo para construir o pacote.
@@ -6,14 +6,14 @@
 
 ---
 
-# Construir pacote npm `@fabioramos/create-esteira-gov` — template spec-driven multi-agente para Claude Code
+# Construir pacote npm `@fabioramos_02/create-esteira-gov` — template spec-driven multi-agente para Claude Code
 
 ## 1. Papel da IA
 Você é **Arquiteto de Plataforma + Engenheiro de DX (Developer Experience)** sênior.
 Domínio: Claude Code (skills, subagentes), scaffolding npm, governo digital MS.
 
 ## 2. Objetivo
-Criar um pacote npm público que, via `npx @fabioramos/create-esteira-gov <nome> --preset <preset>`,
+Criar um pacote npm público que, via `npx @fabioramos_02/create-esteira-gov <nome> --preset <preset>`,
 faz scaffold de um projeto novo já equipado com uma **esteira spec-driven de 4 agentes Claude**
 (Especificar → Planejar → Implementar → Validar). O **core da esteira é agnóstico de linguagem e
 escopo**; a variabilidade (stack, tipo de projeto) vive em **presets** plugáveis.
@@ -22,7 +22,7 @@ escopo**; a variabilidade (stack, tipo de projeto) vive em **presets** plugávei
 
 **Dados fornecidos (resolvidos):**
 - Repo destino: `C:\Users\Fabio\Documents\SETDIG\2026\projetos\spec-driven` (existe, vazio)
-- Nome do pacote: `@fabioramos/create-esteira-gov` — **público**.
+- Nome do pacote: `@fabioramos_02/create-esteira-gov` — **público**.
 - Design System gov: `@design-system-ms/ds-sis@^0.1.0`. Pontos de entrada:
   - `@design-system-ms/ds-sis/css` → CSS pronto (`dist/css/ds-sis.css`)
   - `@design-system-ms/ds-sis` → JS / Web Components (`dist/js/ds-sis.js`)
@@ -112,7 +112,7 @@ Cada agente lê e escreve arquivos versionados em `specs/NNNN-<slug>/`:
 - Output pronto para `npm publish --access public`.
 
 ## 6. Critérios de qualidade (definição de pronto)
-- [ ] `npx @fabioramos/create-esteira-gov teste --preset app` gera projeto que abre no Claude Code com 5 skills resolvendo (`/especificar`, `/planejar`, `/implementar`, `/validar`, `/esteira`).
+- [ ] `npx @fabioramos_02/create-esteira-gov teste --preset app` gera projeto que abre no Claude Code com 5 skills resolvendo (`/especificar`, `/planejar`, `/implementar`, `/validar`, `/esteira`).
 - [ ] Todo `SKILL.md` tem `name:` minúsculo-com-hífen = nome da pasta.
 - [ ] `npm run check` falha se algum arquivo > 250 linhas.
 - [ ] Nenhuma cor/espaçamento hardcoded — tudo via `@design-system-ms/ds-sis`.

@@ -1,4 +1,4 @@
-# @fabioramos/create-esteira-gov
+# @fabioramos_02/create-esteira-gov
 
 Scaffold de uma **esteira spec-driven multi-agente** para Claude Code, pensada para projetos
 novos do governo de MS. Em vez de 14 skills, são **4 agentes + 1 orquestrador**, com o **core
@@ -8,7 +8,7 @@ dados, protótipo, blank). Design System: [`@design-system-ms/ds-sis`](https://w
 ## Uso
 
 ```bash
-npx @fabioramos/create-esteira-gov meu-projeto --preset app
+npx @fabioramos_02/create-esteira-gov meu-projeto --preset app
 # sem --preset abre um wizard para escolher
 cd meu-projeto
 # abra no Claude Code e rode:  /esteira
