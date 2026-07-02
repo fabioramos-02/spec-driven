@@ -14,6 +14,7 @@ Confere se o código cumpre a spec.
 1. Marque cada AC da spec como OK/NOK com evidência.
 2. Rode os gates: `preset.comandos.lint`, `preset.comandos.test`, limite de 250 linhas.
 3. Cheque DS: sem cor/espaçamento hardcoded.
+3.5. Registre dívida técnica: o que foi simplificado, o que quebraria com escala, o que o próximo dev não deve tocar sem contexto.
 4. Veredito: APROVADO só se todos os AC e gates passam.
 
 ## Pronto quando

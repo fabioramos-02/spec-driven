@@ -12,9 +12,10 @@ Desenha COMO construir, antes de escrever código.
 
 ## Passos
 1. Leia a spec e o preset.
-2. Defina camadas e a árvore de arquivos — cada arquivo com 1 responsabilidade e ≤ 250 linhas.
-3. Para cada arquivo: responsabilidade + entrada → saída.
-4. Defina ordem de execução e riscos.
+2. Liste 2–3 abordagens viáveis com tradeoffs (complexidade, manutenção, performance). Escolha UMA, justifique no contexto do preset e dos ACs, registre em "Decisão arquitetural / riscos" do plano.
+3. Defina camadas e a árvore de arquivos — cada arquivo com 1 responsabilidade e ≤ 250 linhas.
+4. Para cada arquivo: responsabilidade + entrada → saída.
+5. Defina ordem de execução e riscos. Inclua o raciocínio da abordagem escolhida vs. descartadas.
 
 ## Pronto quando
 - [ ] todo AC da spec coberto por algum arquivo

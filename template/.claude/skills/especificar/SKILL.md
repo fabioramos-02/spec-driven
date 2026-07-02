@@ -11,7 +11,7 @@ Transforma demanda solta em **spec** rastreável.
 **Produz:** `specs/NNNN-<slug>/spec.md` (base: `specs/_templates/spec.md`).
 
 ## Passos
-1. Pergunte só o crítico (máx. 3): objetivo, escopo, restrições.
+1. Pergunte só o crítico (máx. 3): problema real (não a solução pedida), escopo, restrições.
 2. Crie `specs/NNNN-<slug>/` (NNNN = próximo número sequencial).
 3. Preencha o template: objetivo único, escopo (inclui/não inclui), AC testáveis.
 4. Não invente requisito. Faltou info → registre como suposição explícita.

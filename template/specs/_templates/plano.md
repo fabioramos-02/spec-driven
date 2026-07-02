@@ -18,5 +18,13 @@ src/...
 ## Ordem de execução
 1. ...
 
-## Riscos / decisões
+## Decisão arquitetural / riscos
+
+**Escolha:** <abordagem escolhida> — <justificativa em 1 linha baseada no preset/ACs>
+
+| Alternativa | Prós | Contras |
+|-------------|------|---------|
+|             |      |         |
+
+**Riscos:**
 - ...

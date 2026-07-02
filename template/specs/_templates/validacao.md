@@ -12,5 +12,8 @@
 - [ ] limite de 250 linhas ok
 - [ ] DS: sem cor/espaçamento hardcoded
 
+## Dívida técnica / riscos
+- <simplificação feita e quando vai doer>
+
 ## Veredito
 APROVADO / REPROVADO — <motivo; se reprovado, indicar a etapa para retorno>
